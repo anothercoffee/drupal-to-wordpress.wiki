@@ -14,6 +14,8 @@ It runs a series of MySQL queries to read information from a Drupal database and
 
 Copy folder to a web server or hosting account and run the drupaltowordpress.php script on your browser. Follow the on-screen instructions. You should be able to use any type of MySQL and PHP environment so long as the code can connect to both the Drupal and WordPress databases on the same server. Both databases must share the same connection details.
 
+## Post-migration
 
+Please see my [post-migration notes](http://anothercoffee.net/drupal-to-wordpress-migration-notes/) for help on getting your WordPress up and running after migration.
 
   
