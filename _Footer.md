@@ -1,1 +1,1 @@
-[Contact](http://anothercoffee.net/#contact_us) Another Cup of Coffee Limited &middot; [More help](http://anothercoffee.net/drupal-to-wordpress-migration-notes/)
+[Contact](http://anothercoffee.net/#contact_us) Another Cup of Coffee Limited
