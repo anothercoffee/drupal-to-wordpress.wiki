@@ -1,3 +1,7 @@
+**Update 3 February 2014:** After a good number of migrations since releasing this tool, I'm finding the HTML/PHP/MySQL platform a little too cumbersome for all but the most basic of Drupal configurations. [pyD2W](https://github.com/anothercoffee/pyD2W) is my Python-based command line replacement that is better suited to complex set-ups.
+
+***
+
 This tool performs the bulk of the content migration from **Drupal 6** to **WordPress 3.5**. 
 
 Eventually I aim for it to be a 'wizard' style utility that can be used by less technical people, like web creatives who've been tasked with migrating their clients' sites from various releases of Drupal into the latest version of WordPress. However, these initial versions should definitely be considered beta code and only used by people who know what they're doing when it comes to setting up and configuring content management systems.
